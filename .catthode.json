@@ -1,5 +1,11 @@
 {
-  "name": "opencode",
-  "icon": "fa-solid fa-code",
-  "description": "AI coding agent theme for OpenCode."
+  "name": "OpenCode",
+  "description": "Warm terminal interface theme for OpenCode and Kilo CLI.",
+  "keywords": "opencode kilo cli ai coding agent",
+  "icon": {
+    "glyph": "</>"
+  },
+  "install": {
+    "text": "cp catthode.json ~/.config/opencode/themes/"
+  }
 }
